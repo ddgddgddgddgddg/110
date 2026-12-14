@@ -13,6 +13,8 @@
 翡翠台,http://74.91.26.218:82/live/jade.m3u8
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct4k/
 翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
+凤凰中文（稳定）,http://120.238.84.45:9901/tsfile/live/1007_1.m3u8?key=txiptv
+
 凤凰中文,https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
 凤凰中文,http://cc.123.rr.kg/163189/fhzw
 凤凰中文,http://122.152.202.33/s/81a8a44f/index.m3u8?id=15
@@ -26,8 +28,7 @@
 凤凰中文,http://zmgd.zyrnet.com:8888/hls/110/index.m3u8
 凤凰中文,http://iptv.4666888.xyz/iptv2A.php?id=27
 凤凰中文,http://218.104.239.114:9901/tsfile/live/1013_1.m3u8?key=txiptv
-凤凰中文,http://120.238.84.45:9901/tsfile/live/1007_1.m3u8?key=txiptv
-凤凰资讯,https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
+凤凰资讯（稳定）,https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
 凤凰资讯,https://cc.123.rr.kg/163189/fhzx
 凤凰资讯,http://r.jdshipin.com/0Rp07
 凤凰资讯,http://156.238.248.80:5008/proxy?url=http%3A//38.14.195.5%3A5050/trams/61/playlist.m3u8%3Ftoken%3Dabc123
@@ -43,8 +44,8 @@
 凤凰香港,http://122.152.202.33/s/81a8a44f/index.m3u8?id=fhhk
 凤凰香港,http://r.jdshipin.com/yDoTN
 凤凰香港,http://r.jdshipin.com/NfC0f
+凤凰卫视（稳定）,http://120.196.235.42:9901/tsfile/live/1036_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
 凤凰卫视,http://156.238.248.80:5008/proxy?url=http%3A//38.14.195.5%3A5050/trams/60/playlist.m3u8%3Ftoken%3Dabc123
-凤凰卫视,http://120.196.235.42:9901/tsfile/live/1036_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
 凤凰卫视,http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 明珠台,http://67.220.71.199:2347/livehttpplay?channel_id=30026
 明珠台,http://o11.163189.xyz/stream/tvb/mzt/
